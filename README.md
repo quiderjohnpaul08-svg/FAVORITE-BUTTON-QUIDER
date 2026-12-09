@@ -30,6 +30,20 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 
 The project list is at `/projects`. Use `/projects/queue-ease`, `/projects/broken`, and `/projects/anything-else` to see a project page, the error screen, and the not-found screen.
 
+## Domain Course 6 – Next.js Performance Task No. 2
+
+**1. Which of your files are Client Components, and why?**
+
+The search component and the Favorite Button component are Client Components because they use interactivity. The search component uses useState to filter projects while typing, while the Favorite Button allows users to click and manage their favorites.
+
+**2. Why is your `/projects` page not a Client Component?**
+
+My `/projects` page does not need to be a Client Component because it only reads and displays project data. Keeping it as a Server Component makes the application more efficient and reduces unnecessary client-side JavaScript.
+
+**3. How does the list get from the server page to the search box?**
+
+The `/projects` server page gets the project data and passes it to the search component through props. The search component then uses that data to display and filter the projects based on what the user types.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
